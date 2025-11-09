@@ -1,0 +1,101 @@
+body {
+    background: linear-gradient(135deg, #97ce4c 0%, #f0e14a 100%);
+    min-height: 100vh;
+    padding: 20px 0;
+}
+        
+.main-container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+        
+.header-title {
+    color: #44281d;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+        
+.search-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+        
+.btn-search {
+    background: #44281d;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+        
+.btn-search:hover {
+    background: #97ce4c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(68, 40, 29, 0.4);
+}
+        
+.character-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+        
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+        
+.character-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+        
+.status-badge {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+        
+.status-alive {
+    background: #97ce4c;
+    color: #44281d;
+}
+        
+.status-dead {
+    background: #e89ac7;
+    color: #44281d;
+}
+        
+.status-unknown {
+    background: #f0e14a;
+    color: #44281d;
+}
+        
+#loading {
+    display: none;
+    text-align: center;
+    padding: 40px;
+}
+        
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    color: #44281d;
+}
+        
+#results {
+    display: none;
+}

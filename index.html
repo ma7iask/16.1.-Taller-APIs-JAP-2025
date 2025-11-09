@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty - Buscador de Personajes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-container">
+            <h1 class="header-title">Rick and Morty - Buscador de Personajes</h1>
+            
+            <!-- Sección de búsqueda -->
+            <div class="search-section">
+                <div class="row align-items-end">
+                    <div class="col-md-5 mb-3 mb-md-0">
+                        <label for="characterName" class="form-label fw-bold">Nombre del personaje:</label>
+                        <input type="text" class="form-control" id="characterName" placeholder="Ej: Rick, Morty, Summer...">
+                    </div>
+                    <div class="col-md-3 mb-3 mb-md-0">
+                        <label for="statusFilter" class="form-label fw-bold">Estado:</label>
+                        <select class="form-select" id="statusFilter">
+                            <option value="">Todos</option>
+                            <option value="alive">Vivo</option>
+                            <option value="dead">Muerto</option>
+                            <option value="unknown">Desconocido</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <button class="btn btn-search w-100" id="searchBtn">
+                            Buscar Personajes
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Indicador de carga -->
+            <div id="loading">
+                <div class="spinner-border" role="status">
+                    <span class="visually-hidden">Cargando...</span>
+                </div>
+                <p class="mt-3 text-muted">Buscando personajes en el multiverso...</p>
+            </div>
+            
+            <!-- Resultados -->
+            <div id="results">
+                <h3 class="mb-4">Resultados encontrados: <span id="resultCount" class="text-primary">0</span></h3>
+                <div class="row" id="charactersContainer">
+                    <!-- Aquí se mostrarán las tarjetas de personajes -->
+                </div>
+            </div>
+            
+            <!-- Mensaje cuando no hay resultados -->
+            <div id="noResults" style="display: none;">
+                <div class="alert alert-info text-center" role="alert">
+                    <h4>No se encontraron personajes</h4>
+                    <p>Intentá con otro nombre o filtro diferente</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
